@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - TSWAY</title>
+  <link rel="stylesheet" href="style.css">
+   <link rel="icon" href="favicon.png" type="image/png">
+</head>
+<body>
+
+  <!-- Header/Navbar -->
+  <header>
+    <div class="logo">
+      <a href="about.html"><img src="logo.png"  alt="Company Logo"></a>
+    </div>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav id="navbar">
+      <ul>
+        <li><a href="about.html" ><b>ABOUT US</b></a></li>
+        <li><a href="index.html" ><B>BUSINESS SOLUTION</B></a></li>
+        <li><a href="contact.html"><b>CONTACT US</b></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@tsway.com.np / sales@tsway.com.np</p>
+    <p>Phone: +977-9767982555 / +977-14547188</p>
+    <p>Address: Baluwatar 04, Kathmandu, Nepal</p>
+
+    <div class="map-container">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3532.075637413061!2d85.3324852!3d27.7274113!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb1905c89e4fbb%3A0x0!2zMjfCsDQzJzM4LjciTiA4NcKwMjAnMDYuMiJF!5e0!3m2!1sen!2snp!4v1694773553333!5m2!1sen!2snp" 
+        width="100%" 
+        height="400" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+
+  <!-- Hamburger Menu JS -->
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navbar = document.getElementById('navbar');
+
+    hamburger.addEventListener('click', () => {
+      navbar.classList.toggle('show');
+    });
+
+    document.querySelectorAll('#navbar ul li a').forEach(link => {
+      link.addEventListener('click', () => {
+        navbar.classList.remove('show');
+      });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - TSWAY</title>
+  <link rel="stylesheet" href="about.css">
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.png" type="image/png">
+</head>
+<body>
+
+  <!-- Header/Navbar -->
+  <header>
+    <div class="logo">
+     <a href="about.html"><img src="logo.png"  alt="Company Logo"></a>
+    </div>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav class="navbar">
+      <ul>
+        <li><a href="about.html" ><b>ABOUT US</b></a></li>
+        <li><a href="index.html"><B>BUSINESS SOLUTION</B></a></li>
+        <li><a href="contact.html"><b>CONTACT US</b></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="intro">
+    <h1>TS WAY</h1>
+    <p>Leading the 21st century, a global leader IT company.</p>
+    <a href="index.html" class="view-btn">Our Products</a>
+  </section>
+
+ <!-- Company Profile Section -->
+<section class="company-profile">
+  <div class="profile-box">
+    <div class="profile-content">
+      <h2>TSWAY Co., Ltd.</h2>
+      <h3>Company Profile & Product Scopes</h3>
+
+      <h4>Company Overview</h4>
+      <p>
+        TSWAY Co., Ltd. is a leading technology provider specializing in high-performance middleware
+        solutions, integrated financial platforms, and secure transaction systems. Our mission is to
+        empower financial institutions with secure, scalable, and efficient digital infrastructure.
+      </p>
+
+      <h4>1. TS-WAY Middleware System</h4>
+      <p>
+        TS-WAY is a high-availability middleware platform enabling seamless communication between
+        enterprise systems.
+      </p>
+      <ul>
+        <li>Supports UNIX, Linux, Windows</li>
+        <li>Distributed transaction processing and failout</li>
+        <li>Dynamic load control</li>
+        <li>Data encryption and compression</li>
+        <li>Auto-scaling and incident response</li>
+      </ul>
+      <p><strong>Banking Use in Nepal:</strong><br>
+        Middleware for core banking systems<br>
+        Manages mobile banking, ATM, and inter-bank systems
+      </p>
+
+      <h4>2. RP-MCI System</h4>
+      <p>
+        RP-MCI is a unified gateway solution for messaging and data routing across financial systems.
+      </p>
+      <ul>
+        <li>Gateway Mapper (TCP/IP, X.25, HTTP, SMTP)</li>
+        <li>GUI Studio for monitoring and simulation</li>
+        <li>Journaling and message relay</li>
+        <li>Load balancing and failover support</li>
+      </ul>
+      <p><strong>Banking Use in Nepal:</strong><br>
+        Interface layer for NRB, VISA, mobile apps, ATM networks
+      </p>
+
+      <h4>🔹 TS-OTP (Time-Secure One-Time Password)</h4>
+      <p>
+        Our flagship authentication system, TS-OTP, is designed to overcome the weaknesses of SMS and
+        app-based OTPs. With offline OTP technology, TS-OTP works seamlessly anytime, anywhere — even
+        without internet or mobile networks.
+      </p>
+      <ul>
+        <li>✅ NRB & ISO 27001 compliant</li>
+        <li>✅ Fraud prevention with Secure Element chip</li>
+        <li>✅ Available as Mobile App, Card, and Token</li>
+        <li>✅ Cost-effective alternative to SMS OTP</li>
+      </ul>
+
+      <h4>Our Mission</h4>
+      <p>
+        To secure and simplify digital transactions by delivering innovative authentication and
+        payment security systems tailored for Nepal’s financial landscape.
+      </p>
+
+      <h4>Our Vision</h4>
+      <p>
+        To become the leading provider of trusted digital security and payment infrastructure in Nepal
+        and South Asia, enabling a safer, smarter, and more connected financial future.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+ 
+
+  <!-- Footer -->
+  <footer>
+    <p>TSWAY</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Hamburger toggle
+    document.addEventListener("DOMContentLoaded", function() {
+      const hamburger = document.querySelector(".hamburger");
+      const navbar = document.querySelector(".navbar");
+
+      hamburger.addEventListener("click", () => {
+        navbar.classList.toggle("show");
+      });
+
+      document.querySelectorAll(".navbar ul li a").forEach(link => {
+        link.addEventListener("click", () => {
+          navbar.classList.remove("show");
+        });
+      });
+    });
+
+    // Scroll animation for profile-box
+    document.addEventListener("scroll", function() {
+      const box = document.querySelector(".profile-box");
+      const boxTop = box.getBoundingClientRect().top;
+      const triggerPoint = window.innerHeight * 0.8;
+
+      if (boxTop < triggerPoint) {
+        box.classList.add("show");
+      }
+    });
+  </script>
+
+</body>
+</html>
